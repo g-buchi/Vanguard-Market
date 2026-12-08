@@ -1,0 +1,188 @@
+# PROJECT: Build a Professional E-Commerce Website Using HTML, CSS & JavaScript
+
+Act as an expert frontend web developer and UI/UX designer. Create a modern, beautiful, responsive, and functional e-commerce website using only:
+
+- HTML5
+- CSS3
+- Vanilla JavaScript
+
+Do not use React, Angular, Vue, Bootstrap, Tailwind CSS, or any frontend framework.
+
+## 1. Website Design
+
+Create a premium online shopping website inspired by Amazon, Nike, and Shopify.
+
+Design requirements:
+- Modern and attractive interface.
+- Professional homepage layout.
+- Beautiful product cards.
+- Smooth animations and transitions.
+- Responsive navigation bar.
+- Attractive colors and typography.
+- Mobile-friendly design.
+- Clean and professional user experience.
+
+## 2. Homepage
+
+Create a homepage containing:
+
+- Website logo and navigation menu.
+- Search bar.
+- Shopping cart icon.
+- Hero section with promotional banner.
+- Featured products.
+- Trending products.
+- New arrivals.
+- Product categories.
+- Special offers and discounts.
+- Customer testimonials.
+- Newsletter subscription.
+- Professional footer.
+
+## 3. Product Page
+
+Include:
+- Product images.
+- Product names.
+- Product descriptions.
+- Product prices.
+- Discount prices.
+- Star ratings.
+- Product categories.
+- Add to Cart button.
+- Buy Now button.
+- Product quantity selector.
+- Related products.
+
+## 4. Shopping Cart
+
+Implement a fully functional shopping cart using JavaScript.
+
+Features:
+- Add products to cart.
+- Remove products.
+- Increase and decrease quantities.
+- Calculate subtotal automatically.
+- Calculate total price.
+- Display the number of cart items.
+- Save cart data using localStorage.
+- Display an empty-cart message.
+
+## 5. Search and Filtering
+
+Implement:
+- Live product search.
+- Search by product name.
+- Filter by category.
+- Filter by price.
+- Sort by lowest price.
+- Sort by highest price.
+- Sort by newest products.
+
+## 6. Checkout Page
+
+Create a professional checkout interface containing:
+- Customer full name.
+- Email address.
+- Phone number.
+- Delivery address.
+- City and state.
+- Order summary.
+- Total payment.
+- Place Order button.
+
+Use JavaScript for form validation and order processing demonstrations.
+
+## 7. Login and Registration
+
+Create:
+- Login page.
+- Registration page.
+- Password visibility toggle.
+- Form validation.
+- Logout functionality.
+
+For this frontend-only version, use localStorage for demonstration purposes. Clearly explain that real authentication requires a secure backend.
+
+## 8. Admin Dashboard
+
+Create an admin interface that allows administrators to:
+- Add products.
+- Edit products.
+- Delete products.
+- View available products.
+- Manage product prices.
+- Manage product categories.
+- View customer orders.
+- Update order statuses.
+
+Use JavaScript and localStorage for demonstration data.
+
+## 9. Folder Structure
+
+Create the following project structure:
+
+ecommerce-website/
+│
+├── index.html
+├── shop.html
+├── product.html
+├── cart.html
+├── checkout.html
+├── login.html
+├── register.html
+├── admin.html
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   ├── main.js
+│   ├── products.js
+│   ├── cart.js
+│   ├── checkout.js
+│   ├── auth.js
+│   └── admin.js
+│
+└── images/
+    └── product-images/
+
+## 10. JavaScript Functionality
+
+Use Vanilla JavaScript to implement:
+- Dynamic product rendering.
+- Shopping cart functionality.
+- Search and filtering.
+- Product sorting.
+- Form validation.
+- Local storage.
+- Cart calculations.
+- Order processing demonstration.
+- Admin product management.
+- Mobile navigation menu.
+
+## 11. Important Requirements
+
+- Use semantic HTML5.
+- Write clean and organized CSS.
+- Use modern CSS Flexbox and Grid.
+- Write reusable JavaScript functions.
+- Make every button functional.
+- Make every navigation link work.
+- Ensure responsiveness on mobile, tablet, and desktop.
+- Add attractive hover effects.
+- Include realistic sample products.
+- Avoid unnecessary code duplication.
+- Add comments to explain important code sections.
+
+## 12. Final Instructions
+
+Build the complete website step by step.
+
+First create the project folders and files, then write the HTML, CSS, and JavaScript.
+
+Do not stop after creating the homepage.
+
+Ensure all pages are connected and all frontend features work correctly.
+
+The final result should look like a professional commercial e-commerce website that is ready for further development and backend integration.

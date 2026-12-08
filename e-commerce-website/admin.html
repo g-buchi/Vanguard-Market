@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard | Vanguard Market</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">V</span>
+        <span>Vanguard Market</span>
+      </a>
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="cart.html">Cart</a>
+        <a href="admin.html" class="active">Admin</a>
+      </nav>
+      <div class="header-actions">
+        <a href="login.html" class="icon-btn" id="account-nav-link">👤 <span class="btn-label">Account</span></a>
+        <a href="cart.html" class="icon-btn cart-btn">🛒 <span class="btn-label">Cart</span> <span class="cart-badge" data-cart-count>0</span></a>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobile-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="cart.html">Cart (<span data-cart-count>0</span>)</a></li>
+        <li><a href="admin.html">Admin Dashboard</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Admin Dashboard</h1>
+      <p>Manage catalog products, pricing, categories, and customer order statuses via localStorage.</p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span>Active Products</span>
+          <strong id="stat-products">0</strong>
+        </div>
+        <div class="stat-card">
+          <span>Total Orders</span>
+          <strong id="stat-orders">0</strong>
+        </div>
+        <div class="stat-card">
+          <span>Demo Revenue</span>
+          <strong id="stat-revenue">$0.00</strong>
+        </div>
+        <div class="stat-card">
+          <span>Pending Orders</span>
+          <strong id="stat-pending">0</strong>
+        </div>
+      </div>
+
+      <div class="admin-grid">
+        <!-- Product Form -->
+        <div class="card-box">
+          <h2 id="admin-form-title" style="font-size: 1.2rem; margin-bottom: 1rem;">Add New Product</h2>
+          <form id="admin-product-form">
+            <input type="hidden" id="admin-edit-id" />
+
+            <div class="form-group">
+              <label for="prod-name">Product Name *</label>
+              <input type="text" id="prod-name" placeholder="e.g. TrailBlaze Gore-Tex Boot" required />
+            </div>
+
+            <div class="form-group">
+              <label for="prod-category">Category *</label>
+              <input type="text" id="prod-category" list="category-suggestions" placeholder="Footwear, Electronics, Apparel..." required />
+              <datalist id="category-suggestions">
+                <option value="Footwear"></option>
+                <option value="Electronics"></option>
+                <option value="Apparel"></option>
+                <option value="Accessories"></option>
+              </datalist>
+            </div>
+
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="prod-price">Regular Price ($) *</label>
+                <input type="number" id="prod-price" step="0.01" min="1" placeholder="129.00" required />
+              </div>
+              <div class="form-group">
+                <label for="prod-discount">Sale Price ($)</label>
+                <input type="number" id="prod-discount" step="0.01" min="0" placeholder="Optional" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="prod-image">Image URL or Path</label>
+              <input type="text" id="prod-image" placeholder="images/product-images/item.jpg or https://..." />
+            </div>
+
+            <div class="form-group">
+              <label for="prod-description">Description</label>
+              <textarea id="prod-description" rows="3" placeholder="Short product summary..."></textarea>
+            </div>
+
+            <div style="display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.1rem; font-size: 0.88rem;">
+              <label class="filter-option"><input type="checkbox" id="prod-featured" /> Featured</label>
+              <label class="filter-option"><input type="checkbox" id="prod-trending" /> Trending</label>
+              <label class="filter-option"><input type="checkbox" id="prod-new" checked /> New Arrival</label>
+            </div>
+
+            <div style="display: flex; gap: 0.6rem; flex-wrap: wrap;">
+              <button type="submit" class="btn btn-primary" style="flex: 1;">Save Product</button>
+              <button type="button" class="btn btn-outline" id="admin-cancel-edit" style="display: none;">Cancel</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Catalog & Orders Tables -->
+        <div style="display: flex; flex-direction: column; gap: 1.75rem;">
+          <div class="card-box">
+            <h2 style="font-size: 1.2rem; margin-bottom: 1rem;">Catalog Products</h2>
+            <div class="table-responsive">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Product</th>
+                    <th>Category</th>
+                    <th>Price</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="admin-products-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="card-box">
+            <h2 style="font-size: 1.2rem; margin-bottom: 1rem;">Customer Orders</h2>
+            <div class="table-responsive">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Order ID</th>
+                    <th>Customer</th>
+                    <th>Total</th>
+                    <th>Status</th>
+                    <th>Update</th>
+                  </tr>
+                </thead>
+                <tbody id="admin-orders-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>© <span id="footer-year">2026</span> Vanguard Market</span>
+        <span><a href="index.html">Home</a> · <a href="shop.html">Shop</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

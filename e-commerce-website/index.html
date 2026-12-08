@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vanguard Market | Modern Gear, Footwear & Essentials</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="announcement-bar">
+    <strong>Free Shipping</strong> on orders over $100 · Use code <strong>VANGUARD15</strong> at checkout
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">V</span>
+        <span>Vanguard Market</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="shop.html?category=Footwear">Footwear</a>
+        <a href="shop.html?category=Electronics">Electronics</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+
+      <form class="header-search" id="header-search-form" role="search">
+        <label for="header-search-input" class="sr-only">Search products</label>
+        <input type="search" id="header-search-input" placeholder="Search gear, shoes, audio..." />
+        <button type="submit">Search</button>
+      </form>
+
+      <div class="header-actions">
+        <a href="login.html" class="icon-btn" id="account-nav-link">
+          👤 <span class="btn-label">Account</span>
+        </a>
+        <a href="cart.html" class="icon-btn cart-btn">
+          🛒 <span class="btn-label">Cart</span>
+          <span class="cart-badge" data-cart-count>0</span>
+        </a>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false">
+          ☰
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav">
+      <form class="header-search" style="max-width: 100%; flex: none;" onsubmit="event.preventDefault(); const v = this.querySelector('input').value.trim(); window.location.href = v ? 'shop.html?q=' + encodeURIComponent(v) : 'shop.html';">
+        <input type="search" placeholder="Search products..." aria-label="Mobile search" />
+        <button type="submit">Go</button>
+      </form>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">All Products</a></li>
+        <li><a href="cart.html">Shopping Cart (<span data-cart-count>0</span>)</a></li>
+        <li><a href="checkout.html">Checkout</a></li>
+        <li><a href="login.html">Login / Register</a></li>
+        <li><a href="admin.html">Admin Dashboard</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-tag">Autumn / Winter Drop 2026</span>
+          <h1>Built for motion, crafted for everyday life.</h1>
+          <p>
+            Discover performance footwear, studio audio, weather-ready apparel, and everyday carry
+            engineered to move effortlessly from work to weekend.
+          </p>
+          <div class="hero-cta">
+            <a href="shop.html" class="btn btn-primary">Shop All Products</a>
+            <a href="shop.html?category=Footwear" class="btn btn-ghost-light">Explore Footwear</a>
+          </div>
+          <div class="hero-metrics">
+            <div>
+              <strong>4.8 ★</strong>
+              <span>Average Customer Rating</span>
+            </div>
+            <div>
+              <strong>30-Day</strong>
+              <span>Hassle-Free Returns</span>
+            </div>
+            <div>
+              <strong>24/7</strong>
+              <span>Order Tracking</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <img
+            src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+            alt="AeroStride Carbon Running Shoes featured hero product"
+          />
+          <div class="hero-card-footer">
+            <div>
+              <small>Featured Drop</small>
+              <strong>AeroStride Carbon · $119</strong>
+            </div>
+            <a href="product.html?id=prod-101" class="btn btn-primary btn-sm">View Item</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Shop by Category</h2>
+            <p>Focused collections across apparel, footwear, electronics, and carry.</p>
+          </div>
+          <a href="shop.html" class="view-all-link">View Catalog →</a>
+        </div>
+
+        <div class="categories-grid">
+          <a href="shop.html?category=Footwear" class="category-card">
+            <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=700&q=80" alt="Footwear category" />
+            <div class="category-card-overlay">
+              <h3>Footwear</h3>
+              <span>Runners & everyday sneakers</span>
+            </div>
+          </a>
+          <a href="shop.html?category=Electronics" class="category-card">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=700&q=80" alt="Electronics category" />
+            <div class="category-card-overlay">
+              <h3>Electronics</h3>
+              <span>Audio & smart wearables</span>
+            </div>
+          </a>
+          <a href="shop.html?category=Apparel" class="category-card">
+            <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=700&q=80" alt="Apparel category" />
+            <div class="category-card-overlay">
+              <h3>Apparel</h3>
+              <span>Outerwear & merino layers</span>
+            </div>
+          </a>
+          <a href="shop.html?category=Accessories" class="category-card">
+            <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=700&q=80" alt="Accessories category" />
+            <div class="category-card-overlay">
+              <h3>Accessories</h3>
+              <span>Backpacks & eyewear</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Featured Products</h2>
+            <p>Handpicked bestsellers and customer favorites.</p>
+          </div>
+          <a href="shop.html" class="view-all-link">Shop All →</a>
+        </div>
+        <div class="products-grid" id="featured-products-grid"></div>
+      </div>
+    </section>
+
+    <!-- Special Offer Banner -->
+    <section class="section">
+      <div class="container">
+        <div class="promo-banner">
+          <div>
+            <h2>Seasonal Markdowns — Up to 25% Off</h2>
+            <p>Upgrade your rotation with limited-time pricing on studio headphones, running shoes, and shell jackets.</p>
+          </div>
+          <a href="shop.html" class="btn btn-secondary">Browse Deals</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trending Products -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Trending Now</h2>
+            <p>What shoppers are adding to their carts this week.</p>
+          </div>
+          <a href="shop.html" class="view-all-link">See All →</a>
+        </div>
+        <div class="products-grid" id="trending-products-grid"></div>
+      </div>
+    </section>
+
+    <!-- New Arrivals -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>New Arrivals</h2>
+            <p>Freshly released pieces added to our catalog.</p>
+          </div>
+          <a href="shop.html" class="view-all-link">Explore New →</a>
+        </div>
+        <div class="products-grid" id="new-arrivals-grid"></div>
+      </div>
+    </section>
+
+    <!-- Testimonials & Newsletter -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Trusted by Everyday Shoppers</h2>
+            <p>Real feedback on build quality, comfort, and delivery speed.</p>
+          </div>
+        </div>
+
+        <div class="testimonials-grid" style="margin-bottom: 2.75rem;">
+          <article class="testimonial-card">
+            <p>"The AeroStride runners felt broken-in on day one. Lightweight, snappy, and great support for long morning runs."</p>
+            <div class="testimonial-author">
+              <div>
+                <strong>Devon Brooks</strong>
+                <span>Verified Footwear Buyer</span>
+              </div>
+              <span style="color: #d97706;">★★★★★</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <p>"The ANC headphones cut out commute noise cleanly and easily last me a full week of work calls and travel."</p>
+            <div class="testimonial-author">
+              <div>
+                <strong>Hannah Lind</strong>
+                <span>Verified Electronics Buyer</span>
+              </div>
+              <span style="color: #d97706;">★★★★★</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <p>"Clean layout, fast checkout, and the Nomad backpack holds my laptop, charger, and gym gear without feeling bulky."</p>
+            <div class="testimonial-author">
+              <div>
+                <strong>Carlos Mendez</strong>
+                <span>Verified Accessories Buyer</span>
+              </div>
+              <span style="color: #d97706;">★★★★★</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="newsletter-box">
+          <div>
+            <h2>Get Early Access & Member Perks</h2>
+            <p>Sign up for new product drops, seasonal sales, and member-only offers.</p>
+          </div>
+          <form class="newsletter-form" id="newsletter-form">
+            <label for="newsletter-email" class="sr-only">Email address</label>
+            <input type="email" id="newsletter-email" placeholder="you@example.com" required />
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo" style="color: #fff;">
+            <span class="logo-mark">V</span>
+            <span>Vanguard Market</span>
+          </a>
+          <p>Modern storefront built with semantic HTML5, CSS3, and Vanilla JavaScript.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Store</h4>
+          <ul>
+            <li><a href="shop.html">All Products</a></li>
+            <li><a href="shop.html?category=Footwear">Footwear</a></li>
+            <li><a href="shop.html?category=Electronics">Electronics</a></li>
+            <li><a href="shop.html?category=Apparel">Apparel</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Account</h4>
+          <ul>
+            <li><a href="cart.html">Shopping Cart</a></li>
+            <li><a href="checkout.html">Checkout</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="register.html">Register</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Management</h4>
+          <ul>
+            <li><a href="admin.html">Admin Dashboard</a></li>
+            <li><a href="shop.html?category=Accessories">Accessories</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="footer-year">2026</span> Vanguard Market. All rights reserved.</span>
+        <span>Demo Frontend Storefront · localStorage Persistence</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

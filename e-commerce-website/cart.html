@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shopping Cart | Vanguard Market</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">V</span>
+        <span>Vanguard Market</span>
+      </a>
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="cart.html" class="active">Cart</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+      <div class="header-actions">
+        <a href="login.html" class="icon-btn" id="account-nav-link">👤 <span class="btn-label">Account</span></a>
+        <a href="cart.html" class="icon-btn cart-btn">🛒 <span class="btn-label">Cart</span> <span class="cart-badge" data-cart-count>0</span></a>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobile-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="cart.html">Cart (<span data-cart-count>0</span>)</a></li>
+        <li><a href="checkout.html">Checkout</a></li>
+        <li><a href="login.html">Login / Register</a></li>
+        <li><a href="admin.html">Admin Dashboard</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Shopping Cart</h1>
+      <p>Review your items, adjust quantities, or proceed to checkout.</p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container cart-layout">
+      <div class="card-box">
+        <div id="cart-items-container"></div>
+      </div>
+
+      <aside class="card-box" aria-label="Order Summary">
+        <h2 style="font-size: 1.25rem; margin-bottom: 1.1rem;">Order Summary</h2>
+        <div class="summary-row">
+          <span>Subtotal</span>
+          <strong id="cart-subtotal">$0.00</strong>
+        </div>
+        <div class="summary-row">
+          <span>Shipping (Free over $100)</span>
+          <strong id="cart-shipping">$0.00</strong>
+        </div>
+        <div class="summary-total">
+          <span>Total</span>
+          <span id="cart-total">$0.00</span>
+        </div>
+        <div style="margin-top: 1.35rem; display: flex; flex-direction: column; gap: 0.65rem;">
+          <a href="checkout.html" id="proceed-checkout-btn" class="btn btn-primary">Proceed to Checkout</a>
+          <a href="shop.html" class="btn btn-outline">Continue Shopping</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>© <span id="footer-year">2026</span> Vanguard Market</span>
+        <span><a href="shop.html">Shop</a> · <a href="checkout.html">Checkout</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

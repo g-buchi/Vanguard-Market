@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create Account | Vanguard Market</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">V</span>
+        <span>Vanguard Market</span>
+      </a>
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="cart.html">Cart</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+      <div class="header-actions">
+        <a href="login.html" class="icon-btn" id="account-nav-link">👤 <span class="btn-label">Account</span></a>
+        <a href="cart.html" class="icon-btn cart-btn">🛒 <span class="btn-label">Cart</span> <span class="cart-badge" data-cart-count>0</span></a>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobile-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="cart.html">Cart (<span data-cart-count>0</span>)</a></li>
+        <li><a href="login.html">Sign In</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="card-box auth-card">
+      <h1 style="font-size: 1.5rem; margin-bottom: 0.4rem;">Create Account</h1>
+      <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 1rem;">
+        Register a local demo shopper profile.
+      </p>
+
+      <div class="alert alert-info">
+        <strong>Security Note:</strong> Demo registration saves data locally in your browser's <code>localStorage</code>. Real authentication requires a secure backend API with password hashing and server-side session verification.
+      </div>
+
+      <form id="register-form" novalidate>
+        <div class="form-group">
+          <label for="reg-name">Full Name</label>
+          <input type="text" id="reg-name" placeholder="Jordan Taylor" required />
+          <span class="form-error" id="err-reg-name"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="reg-email">Email Address</label>
+          <input type="email" id="reg-email" placeholder="jordan@example.com" required />
+          <span class="form-error" id="err-reg-email"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="reg-password">Password (min. 8 characters)</label>
+          <div class="password-wrapper">
+            <input type="password" id="reg-password" placeholder="Create a strong password" required />
+            <button type="button" class="password-toggle" data-target="reg-password">Show</button>
+          </div>
+          <span class="form-error" id="err-reg-password"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="reg-confirm">Confirm Password</label>
+          <div class="password-wrapper">
+            <input type="password" id="reg-confirm" placeholder="Repeat password" required />
+            <button type="button" class="password-toggle" data-target="reg-confirm">Show</button>
+          </div>
+          <span class="form-error" id="err-reg-confirm"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Create Account</button>
+      </form>
+
+      <p style="margin-top: 1.15rem; font-size: 0.9rem; color: var(--text-secondary); text-align: center;">
+        Already have an account? <a href="login.html" style="color: var(--accent); font-weight: 700;">Sign in</a>
+      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>© <span id="footer-year">2026</span> Vanguard Market</span>
+        <span><a href="index.html">Home</a> · <a href="shop.html">Shop</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

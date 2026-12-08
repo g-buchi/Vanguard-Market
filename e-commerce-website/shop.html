@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop Catalog | Vanguard Market</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">V</span>
+        <span>Vanguard Market</span>
+      </a>
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="index.html">Home</a>
+        <a href="shop.html" class="active">Shop</a>
+        <a href="cart.html">Cart</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+      <div class="header-actions">
+        <a href="login.html" class="icon-btn" id="account-nav-link">👤 <span class="btn-label">Account</span></a>
+        <a href="cart.html" class="icon-btn cart-btn">🛒 <span class="btn-label">Cart</span> <span class="cart-badge" data-cart-count>0</span></a>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobile-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="cart.html">Cart (<span data-cart-count>0</span>)</a></li>
+        <li><a href="checkout.html">Checkout</a></li>
+        <li><a href="login.html">Login / Register</a></li>
+        <li><a href="admin.html">Admin Dashboard</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Shop All Products</h1>
+      <p>Search by name, filter by category or price, and sort the catalog dynamically.</p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container shop-layout">
+      <aside class="filter-panel" aria-label="Product Filters">
+        <div class="filter-group">
+          <h3>Category</h3>
+          <div id="category-filter-list"></div>
+        </div>
+
+        <div class="filter-group">
+          <h3>Max Price: <span id="max-price-label">$300.00</span></h3>
+          <input type="range" id="max-price-input" min="20" max="300" step="5" value="300" style="width: 100%;" />
+        </div>
+
+        <button type="button" class="btn btn-outline btn-sm" id="reset-filters-btn" style="width: 100%;">
+          Reset All Filters
+        </button>
+      </aside>
+
+      <div>
+        <div class="shop-toolbar">
+          <div style="display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap; flex: 1;">
+            <input type="search" id="shop-search-input" placeholder="Search by product name..." aria-label="Search by product name" style="min-width: 220px;" />
+            <span id="shop-results-count" style="font-size: 0.9rem; color: var(--text-secondary);"></span>
+          </div>
+
+          <div style="display: flex; align-items: center; gap: 0.5rem;">
+            <label for="sort-select" style="font-size: 0.88rem; font-weight: 600;">Sort by:</label>
+            <select id="sort-select">
+              <option value="newest">Newest Products</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="products-grid" id="shop-products-grid"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>© <span id="footer-year">2026</span> Vanguard Market</span>
+        <span><a href="index.html">Home</a> · <a href="cart.html">Cart</a> · <a href="admin.html">Admin</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

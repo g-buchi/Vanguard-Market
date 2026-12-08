@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Details | Vanguard Market</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">V</span>
+        <span>Vanguard Market</span>
+      </a>
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="index.html">Home</a>
+        <a href="shop.html" class="active">Shop</a>
+        <a href="cart.html">Cart</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+      <div class="header-actions">
+        <a href="login.html" class="icon-btn" id="account-nav-link">👤 <span class="btn-label">Account</span></a>
+        <a href="cart.html" class="icon-btn cart-btn">🛒 <span class="btn-label">Cart</span> <span class="cart-badge" data-cart-count>0</span></a>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobile-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="cart.html">Cart (<span data-cart-count>0</span>)</a></li>
+        <li><a href="checkout.html">Checkout</a></li>
+        <li><a href="login.html">Login / Register</a></li>
+        <li><a href="admin.html">Admin Dashboard</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div style="margin-bottom: 1.25rem;">
+        <a href="shop.html" class="view-all-link">← Back to Catalog</a>
+      </div>
+
+      <div id="product-detail-container"></div>
+
+      <section style="margin-top: 3.5rem;">
+        <div class="section-header">
+          <div>
+            <h2>Related Products</h2>
+            <p>More items you might like.</p>
+          </div>
+        </div>
+        <div class="products-grid" id="related-products-grid"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>© <span id="footer-year">2026</span> Vanguard Market</span>
+        <span><a href="shop.html">Shop</a> · <a href="cart.html">Cart</a> · <a href="checkout.html">Checkout</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
